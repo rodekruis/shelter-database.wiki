@@ -1,2 +1,3 @@
 [Short term road map](wiki/roadmap)
-Long term road map
+[Long term road map](wiki/future)
+
