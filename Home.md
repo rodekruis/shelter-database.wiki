@@ -1,2 +1,2 @@
-[Short term road map](rodekruis/shelter-database/wiki/roadmap)
+[Short term road map](wiki/roadmap)
 Long term road map
