@@ -1,4 +1,4 @@
-# Roadmap to soft launch
+# Roadmap to soft launch (shelter-database.humanitariandata.nl)
 
 ## Landing page
 - [x] First entry point, proper balancing of name, payoff and two functionalities
@@ -24,6 +24,28 @@
 - [x] Upload of all form fields in the database
 - [x] Integration with humanitarian.id API to find and select out of 3700 organizations
 
+
+
+# Roadmap to hard launch (shelter-database.org)
+
+## Added functionality
+- [ ] Integrate comments section on shelter detail page
+- [ ] Rating system (thumbs up, thumbs down) by visitor
+
+## Testing
+- [ ] Thorough test of website by a number of new visitors
+- [ ] Fix bugs
+
+## Database
+- [ ] Export latest shelters to a backup, for import later
+- [ ] Import latest shelters
+- [ ] Import documents and pictures (if not in the import files)
+
+## Server
+- [ ] Backup the code, database and documents on live server
+- [ ] Collect missing pictures of shelters already in the database
+- [ ] Move all documents, pictures and drawings to the live server
+- [ ] Replace existing code with new code
 
 
 
