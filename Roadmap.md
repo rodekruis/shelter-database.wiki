@@ -1,4 +1,5 @@
-# Roadmap to soft launch (shelter-database.humanitariandata.nl)
+# Roadmap to soft launch 
+(shelter-database.humanitariandata.nl)
 
 ## Landing page
 - [x] First entry point, proper balancing of name, payoff and two functionalities
@@ -26,7 +27,8 @@
 
 
 
-# Roadmap to hard launch (shelter-database.org)
+# Roadmap to hard launch 
+(shelter-database.org)
 
 ## Added functionality
 - [ ] Integrate comments section on shelter detail page
