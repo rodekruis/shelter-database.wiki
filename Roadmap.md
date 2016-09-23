@@ -38,6 +38,7 @@
 - [ ] Rating system (thumbs up, thumbs down) by visitor
 - [ ] Add organization logo + upload (connected to current logged in user)
 - [ ] Email notification to admin when new shelter is added (for review)
+- [ ] Add HXL tags to API
 
 ## Testing
 - [ ] Thorough test of website by a number of new visitors
