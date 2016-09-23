@@ -5,7 +5,6 @@
 - [x] First entry point, proper balancing of name, payoff and two functionalities
 - [x] Indicator on bottom of page to show more information
 - [x] Fix logo's of supporting partners
-- [ ] Update text, payoff and titles where needed
 - [x] Add block with map that links to dashboard
 - [ ] Add list of latest shelters to landing page
 - [x] Link search input on landing page to dashboard
@@ -21,18 +20,24 @@
 - [x] Add print functionality that prints the content of the detail page
 
 ## Contribute page
+- [x] Get all form entry to work
 - [x] Form validation on required fields
 - [x] Upload of all form fields in the database
 - [x] Integration with humanitarian.id API to find and select out of 3700 organizations
-
+- [x] Thank you message when shelter is uploaded
 
 
 # Roadmap to hard launch 
 (shelter-database.org)
 
-## Added functionality
+## Add functionality
+- [ ] Update text, payoff and titles where needed
+- [ ] Add disclaimer to website
+- [ ] Add section on open data API (for developers)
 - [ ] Integrate comments section on shelter detail page
 - [ ] Rating system (thumbs up, thumbs down) by visitor
+- [ ] Add organization logo + upload (connected to current logged in user)
+- [ ] Email notification to admin when new shelter is added (for review)
 
 ## Testing
 - [ ] Thorough test of website by a number of new visitors
@@ -48,8 +53,4 @@
 - [ ] Collect missing pictures of shelters already in the database
 - [ ] Move all documents, pictures and drawings to the live server
 - [ ] Replace existing code with new code
-
-
-
-
 
