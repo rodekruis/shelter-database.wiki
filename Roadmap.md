@@ -6,7 +6,7 @@
 - [x] Indicator on bottom of page to show more information
 - [x] Fix logo's of supporting partners
 - [x] Add block with map that links to dashboard
-- [ ] Add list of latest shelters to landing page
+- [x] Add list of latest shelters to landing page
 - [x] Link search input on landing page to dashboard
 
 ## Shelter dashboard and search page
