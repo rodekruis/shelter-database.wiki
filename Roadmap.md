@@ -18,6 +18,7 @@
 - [x] Add document links
 - [x] Add drawings to attributes through modal popup
 - [x] Add print functionality that prints the content of the detail page
+- [ ] Switch to use of keys instead of prettytext
 
 ## Contribute page
 - [x] Get all form entry to work
