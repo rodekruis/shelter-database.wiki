@@ -8,6 +8,7 @@
 - [x] Add block with map that links to dashboard
 - [x] Add list of latest shelters to landing page
 - [x] Link search input on landing page to dashboard
+- [ ] Add beta link + feedback option
 
 ## Shelter dashboard and search page
 - [x] Add multiple background layers to map
