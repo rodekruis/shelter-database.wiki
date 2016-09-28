@@ -39,8 +39,10 @@
 - [ ] Add organization logo + upload (connected to current logged in user)
 - [ ] Email notification to admin when new shelter is added (for review)
 - [ ] Add HXL tags to API
+- [ ] Shrink thumbnails
 
 ## Testing
+- [ ] Clean code
 - [ ] Thorough test of website by a number of new visitors
 - [ ] Fix bugs
 
