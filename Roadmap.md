@@ -43,6 +43,10 @@
 - [ ] Add HXL tags to API
 - [ ] Shrink thumbnails
 
+## dissemination
+- [ ] Search engine integration
+- [ ] Backlinking from other platforms
+
 ## Testing
 - [ ] Clean code
 - [ ] Thorough test of website by a number of new visitors
