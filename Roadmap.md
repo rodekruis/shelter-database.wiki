@@ -42,7 +42,7 @@
 - [ ] Email notification to admin when new shelter is added (for review)
 - [ ] Add HXL tags to API
 - [ ] Shrink thumbnails on init
-- [ ] Shrink thumbnails on upload
+- [ ] Shrink thumbnails and other images on upload
 - [x] Optimize page - gzip
 - [ ] Optimize page - join javascript and css in one file
 
