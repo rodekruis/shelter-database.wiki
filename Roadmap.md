@@ -45,6 +45,7 @@
 - [ ] Shrink thumbnails and other images on upload
 - [x] Optimize page - gzip
 - [ ] Optimize page - join javascript and css in one file
+- [ ] Update dashboard to api v2
 
 ## dissemination
 - [ ] Search engine integration
