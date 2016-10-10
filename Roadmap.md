@@ -41,10 +41,10 @@
 - [ ] Add organization logo + upload (connected to current logged in user)
 - [ ] Email notification to admin when new shelter is added (for review)
 - [ ] Add HXL tags to API
-- [ ] Shrink thumbnails on init
+- [x] Shrink thumbnails on init
 - [ ] Shrink thumbnails and other images on upload
 - [x] Optimize page - gzip
-- [ ] Optimize page - join javascript and css in one file
+- [x] Optimize page - join javascript and css in one file
 - [ ] Update dashboard to api v2
 
 ## dissemination
