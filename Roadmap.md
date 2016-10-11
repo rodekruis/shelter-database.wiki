@@ -33,22 +33,22 @@
 (shelter-database.org)
 
 ## Add functionality
+- [x] Shrink thumbnails on init
+- [ ] Shrink thumbnails and other images on upload
+- [ ] Email notification to admin when new shelter is added (for review)
+- [ ] Add organization logo + upload (connected to current logged in user)
 - [ ] Update text, payoff and titles where needed
 - [ ] Add disclaimer to website
 - [ ] Add section on open data API (for developers)
-- [ ] Integrate comments section on shelter detail page
-- [ ] Rating system (thumbs up, thumbs down) by visitor
-- [ ] Add organization logo + upload (connected to current logged in user)
-- [ ] Email notification to admin when new shelter is added (for review)
 - [ ] Add HXL tags to API
-- [x] Shrink thumbnails on init
-- [ ] Shrink thumbnails and other images on upload
 - [x] Optimize page - gzip
 - [x] Optimize page - join javascript and css in one file
 - [ ] Update dashboard to api v2
+- [ ] Integrate comments section on shelter detail page
+- [ ] Rating system (thumbs up, thumbs down) by visitor
 
 ## dissemination
-- [ ] Search engine integration
+- [ ] Search engine integration (CSO)
 - [ ] Backlinking from other platforms
 
 ## Testing
