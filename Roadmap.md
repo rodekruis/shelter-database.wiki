@@ -44,7 +44,7 @@
 - [x] Optimize page - gzip
 - [x] Optimize page - join javascript and css in one file
 - [ ] Update dashboard to api v2
-- [ ] Integrate comments section on shelter detail page
+- [x] Integrate comments section on shelter detail page
 - [ ] Rating system (thumbs up, thumbs down) by visitor
 
 ## dissemination
