@@ -46,7 +46,7 @@
 - [x] Integrate comments section on shelter detail page
 
 ## dissemination
-- [ ] Search engine integration (CSO)
+- [ ] Search engine optimization (SEO)
 - [ ] Backlinking from other platforms
 
 ## Testing
