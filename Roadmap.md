@@ -40,12 +40,10 @@
 - [ ] Update text, payoff and titles where needed
 - [ ] Add disclaimer to website
 - [ ] Add section on open data API (for developers)
-- [ ] Add HXL tags to API
 - [x] Optimize page - gzip
 - [x] Optimize page - join javascript and css in one file
 - [ ] Update dashboard to api v2
 - [x] Integrate comments section on shelter detail page
-- [ ] Rating system (thumbs up, thumbs down) by visitor
 
 ## dissemination
 - [ ] Search engine integration (CSO)
